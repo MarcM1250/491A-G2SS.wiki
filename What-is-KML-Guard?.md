@@ -1,1 +1,1 @@
-[KML Guard](https://github.com/MarcM1250/491A-G2SS/wiki) is a web interface and an API for the retrieval, verification, transferal, and storage of `.kml` markup files between classified and non-classified systems.
+[KML Guard](https://github.com/MarcM1250/491A-G2SS/wiki) is a web interface and API for the retrieval, verification, transferal, and storage of `.kml` markup files between classified and non-classified systems.
