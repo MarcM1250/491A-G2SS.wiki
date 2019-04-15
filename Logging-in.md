@@ -1,6 +1,6 @@
 # Log In
 
-This will be the first page you see when you visit our website. You will be prompted to enter your _email_ and _password_. First time users will want to [create an account](localhost:4200).
+This will be the first page you see when you visit our website. You will be prompted to enter your _email_ and _password_. First time users will want to [create an account](https://github.com/MarcM1250/491A-G2SS/wiki/Registration).
 
 To login into your account, simply enter your credentials into the fields provided and click the _Login_ button.
 
