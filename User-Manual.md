@@ -10,9 +10,13 @@ To create an account, an account administrator can follow these steps:
 3. Upon successful login, you are navigated to our main page.
 4. At the top right of the main page, there is a 'Create Account' button that is only visible to users logged in with admin credentials. Click this button.
 5. Our web form will give you four prompts which must be completed.
+   
    5.1 **Email**: A valid email address, e.g. `john.doe@hotmail.com`
+   
    5.2 **Username**: A username that is at least 6 characters long, containing only A-Z, 0-9 and special characters !, @, #, etc. e.g. `G2SSchris`
+   
    5.3 **Password**: A password that is at least 10 characters, contains at least one number character and one special character, e.g. `!nS3cur3p455w0rd`
+   
    5.4 **Confirm Password**: Type the password you just entered in the previous field
 
 # Logging In
