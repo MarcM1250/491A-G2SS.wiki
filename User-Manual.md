@@ -1,10 +1,14 @@
-# System Context
-KML Guard is a GIS (geographic information system) file hosting service with two main interfaces that will support a cross-domain file sharing requirement. The first interface is a user interface component allowing human users to manually upload individual KML files (and files of other types as well, but KML is the primary interest), along with basic metadata about the file being uploaded – who is uploading it and a brief description of the file. That information, along with the file itself, is accepted by the file upload GUI, and the file and its timestamped metadata is stored in the database. The server then also exposes a machine-to-machine web service API allowing other applications to query the server for information about KML files currently available, and to pull those files as a response to other API calls.
+# About Our System
 
-# System Motivation - Problem to Solve
+## System Context
+KML Guard is a GIS (geographic information system) file hosting service with two main interfaces that will support a cross-domain file sharing requirement. The first interface is a user interface component allowing human users to manually upload individual KML files, along with basic metadata about the file being uploaded – who is uploading it and a brief description of the file. That information, along with the file itself, is accepted by the file upload GUI, and the file and its timestamped metadata is stored in the database. The server then also exposes a machine-to-machine web service API allowing other applications to query the server for information about KML files currently available, and to pull those files as a response to other API calls.
+
+## System Motivation - Problem to Solve
 G2 Software Systems​ (G2SS) contracts with numerous ​DoD agencies​ including NORAD/US Northern Command. At NORAD, G2SS supports ​mission partners​ such as National Guard units, FEMA, state or local governments, etc., sharing GIS files, usually as KML, which provide amplifying information for the US DoD to provide support to those civilian authorities. In order to provide that support, the US DoD needs to engage their resources at the classified level, and so data provided by a state or county, for instance showing flood plain mapping data, needs to be transferred from an unclassified network to a classified one so that the DoD can engage some of their own mission systems to provide machinery, manpower, or other resources in support of civil authority.
 
 # Features of our System
+## Login page
+![login](https://user-images.githubusercontent.com/29315044/56463456-5341c780-6389-11e9-8c65-e0d2e5e23af0.png)
 
 # Creating Accounts 
 An account is required to use KML Guard. 
