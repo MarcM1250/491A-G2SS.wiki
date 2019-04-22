@@ -68,4 +68,5 @@ Upon clicking the Upload button, a form will appear. Fill out the corresponding 
 ![image](https://user-images.githubusercontent.com/36463798/56483449-ead51200-647e-11e9-976a-8898ce42e378.png)
 
 After everything is filled out, click the green Submit button to submit the Upload Form.
-![Upload3](https://user-images.githubusercontent.com/36463798/56483474-0fc98500-647f-11e9-91e0-28ced1f7ba99.PNG)
+![Upload3](https://user-images.githubusercontent.com/36463798/56483523-528b5d00-647f-11e9-8c8d-7b39a52c5c2a.PNG)
+
