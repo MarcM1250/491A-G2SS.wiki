@@ -104,12 +104,26 @@ A call to this API method will generate an authorization token for a user accord
 
 A call to this API method will return a list of all accounts currently in the database. The response will be a json array. An empty array will be returned if there is no account in the database.
 
+#### Response Example
+```javascript
+{
+    "message": "will be added later"
+}
+```
+
 ### Get an Account
 | Method | Header | Route            | Description                                                      |
 |---------|--------|------------------|------------------------------------------------------------------|
 | GET   | Authorization Token    | /api/accounts/username | Return the account information of the specified username |
 
 A call to this API method will return an account with the specified username. The response will be a json object. A message "account does not exist" will be return if the account is not found in the database.
+
+#### Response Example
+```javascript
+{
+    "message": "will be added later"
+}
+```
 
 ### Delete an Account
 | Method | Header | Route            | Description                                                      |
@@ -142,6 +156,13 @@ A call to this API method will result in the creation of a new upload according 
 </tr>
 </table>
 
+#### Response Example
+```javascript
+{
+    "message": "will be added later"
+}
+```
+
 ### Get all Uploads
 | Method | Header | Route            | Description                                                      |
 |---------|--------|------------------|------------------------------------------------------------------|
@@ -149,6 +170,12 @@ A call to this API method will result in the creation of a new upload according 
 
 A call to this API method will return a list of all uploads currently in the database. The response will be a json array. An empty array will be returned if there is no upload in the database.
 
+#### Response Example
+```javascript
+{
+    "message": "will be added later"
+}
+```
 
 ### Get an Upload
 | Method | Header | Route            | Description                                                      |
@@ -156,6 +183,13 @@ A call to this API method will return a list of all uploads currently in the dat
 | GET   | Authorization Token    | /api/uploads/:uploadID | Return an upload with the specified ID |
 
 A call to this API method will return an the upload information according to the upload ID specified in the route. The upload information include the upload_id, files_id, subject, description, upload_date, upload_by, filename, file_size, delete_date, delete_by, last_modified, and parser_errors.
+
+#### Response Example
+```javascript
+{
+    "message": "will be added later"
+}
+```
 
 ### Delete an Upload
 | Method | Header | Route            | Description                                                      |
@@ -180,9 +214,23 @@ A call to this API method will return a download of the KML file with the specif
 
 A call to this API method will return a list of all downloads currently in the database. The response will be a json array. An empty array will be returned if there is no download in the database.
 
+#### Response Example
+```javascript
+{
+    "message": "will be added later"
+}
+```
+
 ### Get all Downloads of a User
 | Method | Header | Route            | Description                                                      |
 |---------|--------|------------------|------------------------------------------------------------------|
 | GET   | Authorization Token    | /api/uploads/:username | Return a list of all downloads made by the specified username |
 
 A call to this API method will return a list of all downloads made by a specific account. 
+
+#### Response Example
+```javascript
+{
+    "message": "will be added later"
+}
+```
