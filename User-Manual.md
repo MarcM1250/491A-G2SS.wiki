@@ -42,20 +42,22 @@ After logging in, you should be brought to the main page containing the table of
 ![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
 
 Click on the row of the file you want to download to expand the details.
-![Download2](https://user-images.githubusercontent.com/36463798/56482873-42717e80-647b-11e9-90ba-01b34d17b674.PNG)
+![D1](https://user-images.githubusercontent.com/36463798/56483617-eb21dd00-647f-11e9-8d67-0b6b5fd3c2e7.png)
+
 
 Now click on the green Download button located on the right side of the expanded details section. The file should now begin to download.
-![Download3](https://user-images.githubusercontent.com/36463798/56482956-c1ff4d80-647b-11e9-91d6-994e9eed31b1.PNG)
+![D2](https://user-images.githubusercontent.com/36463798/56483622-f6750880-647f-11e9-8418-ddd92865af85.png)
 
 ## Deleting Files
 After logging in, you should be brought to the main page containing the table of uploaded files.
 ![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
 
 Click on the row of the file you want to delete to expand the details.
-![Download2](https://user-images.githubusercontent.com/36463798/56482873-42717e80-647b-11e9-90ba-01b34d17b674.PNG)
+![D1](https://user-images.githubusercontent.com/36463798/56483617-eb21dd00-647f-11e9-8d67-0b6b5fd3c2e7.png)
+
 
 Now click on the red Delete button located on the right side of the expanded details section. 
-![Delete](https://user-images.githubusercontent.com/36463798/56483037-34702d80-647c-11e9-8d1c-b0d120c60d24.PNG)
+![D3](https://user-images.githubusercontent.com/36463798/56483627-00970700-6480-11e9-85e9-24b27f470101.png)
 
 The file will be deleted and will no longer show up on the table.
 ![Delete2](https://user-images.githubusercontent.com/36463798/56483097-844ef480-647c-11e9-908f-a9baddc71d1e.PNG)
