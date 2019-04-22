@@ -2,7 +2,8 @@
 * [About our System](#about-our-system)
   * [System Context](#system-context)
   * [System Motivation - Problem to Solve](#system-motivation---problem-to-solve)
-* [Installation Instructions](#installation-instructions)
+* [How to Install](#how-to-install)
+* [How to Run](#how-to-run)
 * [Features of our System](#features-of-our-system)
   * [Creating Accounts](#creating-accounts)
   * [Logging In](#logging-in)
@@ -19,8 +20,28 @@ KML Guard is a GIS (geographic information system) file hosting service with two
 ## System Motivation - Problem to Solve
 G2 Software Systems​ (G2SS) contracts with numerous ​DoD agencies​ including NORAD/US Northern Command. At NORAD, G2SS supports ​mission partners​ such as National Guard units, FEMA, state or local governments, etc., sharing GIS files, usually as KML, which provide amplifying information for the US DoD to provide support to those civilian authorities. In order to provide that support, the US DoD needs to engage their resources at the classified level, and so data provided by a state or county, for instance showing flood plain mapping data, needs to be transferred from an unclassified network to a classified one so that the DoD can engage some of their own mission systems to provide machinery, manpower, or other resources in support of civil authority.
 
-# Installation Instructions
+# How to Install
+1. [Create a GitHub account](https://github.com/join) or [login to your GitHub account](https://github.com/login). 
+2. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) if you don't already have it on your machine. 
+3. [Configure Git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) if you haven't already.
+4. Clone our GitHub repository by entering into your terminal:
+`git clone https://github.com/MarcM1250/491A-G2SS`
 
+# How to Run
+1. Go into the project directory by entering into your terminal:
+`cd 491A-G2SS`
+2. Go into the 'view' directory by entering into your terminal:
+`cd view`
+3. Open a new, separate terminal window and go into the 'server' directory by entering into the new terminal window:
+`cd 491A-G2SS/server`
+4. In the 'view' directory terminal, enter `ng serve`.
+5. In the 'server' directory terminal, enter `npm start`. `npm i` may need to be entered before 'npm start' to install needed packages.
+
+Login page test account credentials from database:
+
+  test username: 'user'
+
+  test password: 'pass'
 # Features of our System
 
 ## Creating Accounts 
