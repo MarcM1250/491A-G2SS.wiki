@@ -1,7 +1,3 @@
-# Table of Contents  
-* [About Our System](#about)  
-  * [System Context](#context)  
-
 # About Our System
 
 ## System Context
