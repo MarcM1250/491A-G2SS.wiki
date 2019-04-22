@@ -1,7 +1,7 @@
 # About Our System
 
 ## System Context
-KML Guard is a GIS (geographic information system) file hosting service with two main interfaces that will support a cross-domain file sharing requirement. The first interface is a user interface component allowing human users to manually upload individual KML files, along with basic metadata about the file being uploaded – who is uploading it and a brief description of the file. That information, along with the file itself, is accepted by the file upload GUI, and the file and its timestamped metadata is stored in the database. The server then also exposes a machine-to-machine web service API allowing other applications to query the server for information about KML files currently available, and to pull those files as a response to other API calls.
+KML Guard is a GIS (geographic information system) file hosting service with two main interfaces that will support a cross-domain file sharing requirement. The first interface is a web interface allowing human users to manually upload individual KML files, along with basic metadata about the file being uploaded – who is uploading it and a brief description of the file. That information, along with the file itself, is accepted by the file upload GUI, and the file and its timestamped metadata is stored in the database. The server then also exposes a machine-to-machine web service API allowing other applications to query the server for information about KML files currently available, and to pull those files as a response to other API calls.
 
 ## System Motivation - Problem to Solve
 G2 Software Systems​ (G2SS) contracts with numerous ​DoD agencies​ including NORAD/US Northern Command. At NORAD, G2SS supports ​mission partners​ such as National Guard units, FEMA, state or local governments, etc., sharing GIS files, usually as KML, which provide amplifying information for the US DoD to provide support to those civilian authorities. In order to provide that support, the US DoD needs to engage their resources at the classified level, and so data provided by a state or county, for instance showing flood plain mapping data, needs to be transferred from an unclassified network to a classified one so that the DoD can engage some of their own mission systems to provide machinery, manpower, or other resources in support of civil authority.
@@ -17,23 +17,23 @@ An account is required to use KML Guard.
 
 To create an account, an account administrator can follow these steps:
 1. Navigate to the KML Guard website where you will be greeted by the login page.
-2. Enter your admin credentials (username and password).
+2. Enter your admin username and password.
 3. Upon successful login, you are navigated to our main page.
 4. At the top right of the main page, there is a 'Create Account' button that is only visible to users logged in with admin credentials. Click this button.
 5. Our web form will give you four prompts which must be completed.
    
-   5.1 **Email**: Email address of the user the account is being created for, e.g. `john.doe@hotmail.com`
+   5.1 **Email**: Email address of the user the account is being created for. e.g. `john.doe@hotmail.com`
    
    5.2 **Username**: A username for the user that is at least 6 characters long, containing only A-Z, 0-9, and special characters !, @, #, etc. e.g. `G2SSjohn`
    
-   5.3 **Password**: A password for the user that is at least 10 characters, contains at least one number character, and one special character, e.g. `!nS3cur3p455w0rd`
+   5.3 **Password**: A password for the user that is at least 10 characters, contains at least one number character, and one special character. e.g. `!nS3cur3p455w0rd`
    
-   5.4 **Confirm Password**: Type the password you just entered in the previous field
+   5.4 **Confirm Password**: Type the password you just entered in the previous field.
 
 # Logging In
 
-This will be the first page you see when you visit our website. You will be prompted to enter your _email_ and _password_. First time users will want to [create an account](https://github.com/MarcM1250/491A-G2SS/wiki/Registration).
+This will be the first page you see when you visit our website. You will be prompted to enter your _username_ and _password_. 
 
-To login into your account, simply enter your credentials into the fields provided and click the _Login_ button.
+To log into your account, simply enter your credentials into the fields provided and click the _Login_ button.
 
 If you have issues logging in, you may want to reset your password. You will be asked to enter your email address as well as your username and we will send you a link to your inbox. Simply click this link and from there, set up a new password.
