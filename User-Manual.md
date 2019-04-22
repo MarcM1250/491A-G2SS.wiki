@@ -11,7 +11,8 @@ G2 Software Systems​ (G2SS) contracts with numerous ​DoD agencies​ includi
 ![login](https://user-images.githubusercontent.com/29315044/56463456-5341c780-6389-11e9-8c65-e0d2e5e23af0.png)
 
 ## Downloading Files
-picture
+After logging in, you should be brought to the main page containing the table of uploaded files.
+![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
 
 # Creating Accounts 
 An account is required to use KML Guard. 
