@@ -62,6 +62,7 @@ The file will be deleted and will no longer show up on the table.
 
 ## Uploading Files
 On the main page of tables, click on the Upload button found on the footer menu.
+![Upload 1](https://user-images.githubusercontent.com/36463798/56483427-cb3de980-647e-11e9-957c-de78e91640a8.PNG)
 
 Upon clicking the Upload button, a form will appear. Fill out the corresponding Filename, File Description, and choose the target file from your computer.
 
