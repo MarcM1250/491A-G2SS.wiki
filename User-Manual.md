@@ -65,5 +65,7 @@ On the main page of tables, click on the Upload button found on the footer menu.
 ![Upload 1](https://user-images.githubusercontent.com/36463798/56483427-cb3de980-647e-11e9-957c-de78e91640a8.PNG)
 
 Upon clicking the Upload button, a form will appear. Fill out the corresponding Filename, File Description, and choose the target file from your computer.
+![image](https://user-images.githubusercontent.com/36463798/56483449-ead51200-647e-11e9-976a-8898ce42e378.png)
 
 After everything is filled out, click the green Submit button to submit the Upload Form.
+![Upload3](https://user-images.githubusercontent.com/36463798/56483474-0fc98500-647f-11e9-91e0-28ced1f7ba99.PNG)
