@@ -58,6 +58,6 @@ To create an account, an account administrator can follow these steps:
 ## Login page
 ![login](https://user-images.githubusercontent.com/29315044/56463456-5341c780-6389-11e9-8c65-e0d2e5e23af0.png)
 
-This will be the first page you'll see when you visit our website. 
+This will be the first page you'll see when you visit our web interface. 
 
 To log into your account, simply enter your credentials into the fields provided and click the _Login_ button.
