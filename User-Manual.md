@@ -9,11 +9,6 @@
   * [Deleting Files](#deleting-files)
   * [Uploading Files](#uploading-files)
 
-
-
-
-
-
 # About our System
 
 ## System Context
@@ -52,36 +47,61 @@ This will be the first page you'll see when you visit our web interface.
 To log into your account, simply enter your credentials into the fields provided and click the _Login_ button.
 
 ## Downloading Files
-After logging in, you should be brought to the main page containing the table of uploaded files.
+After logging in, you should be brought to the main page containing the table of uploaded files:
+
 ![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
 
-Click on the row of the file you want to download to expand the details.
+<br/>
+<br/>
+
+Click on the row of the file you want to download to expand the details:
+
 ![D1](https://user-images.githubusercontent.com/36463798/56483617-eb21dd00-647f-11e9-8d67-0b6b5fd3c2e7.png)
 
+<br/>
+<br/>
 
-Now click on the green Download button located on the right side of the expanded details section. The file should now begin to download.
+Now click on the green Download button located on the right side of the expanded details section. The file should now begin to download:
+
 ![D2](https://user-images.githubusercontent.com/36463798/56483622-f6750880-647f-11e9-8418-ddd92865af85.png)
 
 ## Deleting Files
-After logging in, you should be brought to the main page containing the table of uploaded files.
+After logging in, you should be brought to the main page containing the table of uploaded files:
+
 ![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
 
-Click on the row of the file you want to delete to expand the details.
+<br/>
+<br/>
+
+Click on the row of the file you want to delete to expand the details:
+
 ![D1](https://user-images.githubusercontent.com/36463798/56483617-eb21dd00-647f-11e9-8d67-0b6b5fd3c2e7.png)
 
+<br/>
+<br/>
 
-Now click on the red Delete button located on the right side of the expanded details section. 
+Now click on the red Delete button located on the right side of the expanded details section:
+
 ![D3](https://user-images.githubusercontent.com/36463798/56483627-00970700-6480-11e9-85e9-24b27f470101.png)
 
-The file will be deleted and will no longer show up on the table.
+The file will be deleted and will no longer show up on the table:
+
 ![Delete2](https://user-images.githubusercontent.com/36463798/56483097-844ef480-647c-11e9-908f-a9baddc71d1e.PNG)
 
 ## Uploading Files
-On the main page of tables, click on the Upload button found on the footer menu.
+On the main page of tables, click on the Upload button found on the footer menu:
+
 ![Upload 1](https://user-images.githubusercontent.com/36463798/56483427-cb3de980-647e-11e9-957c-de78e91640a8.PNG)
 
-Upon clicking the Upload button, a form will appear. Fill out the corresponding Filename, File Description, and choose the target file from your computer.
+<br/>
+<br/>
+
+Upon clicking the Upload button, a form will appear. Fill out the corresponding Filename, File Description, and choose the target file from your computer:
+
 ![image](https://user-images.githubusercontent.com/36463798/56483449-ead51200-647e-11e9-976a-8898ce42e378.png)
 
-After everything is filled out, click the green Submit button to submit the Upload Form.
+<br/>
+<br/>
+
+After everything is filled out, click the green Submit button to submit the Upload Form:
 ![Upload3](https://user-images.githubusercontent.com/36463798/56483523-528b5d00-647f-11e9-8c8d-7b39a52c5c2a.PNG)
