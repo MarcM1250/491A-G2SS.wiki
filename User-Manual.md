@@ -22,6 +22,15 @@ Click on the row of the file you want to download to expand the details.
 Now click on the green Download button located on the right side of the expanded details section. The file should now begin to download.
 ![Download3](https://user-images.githubusercontent.com/36463798/56482956-c1ff4d80-647b-11e9-91d6-994e9eed31b1.PNG)
 
+## Deleting Files
+After logging in, you should be brought to the main page containing the table of uploaded files.
+![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
+
+Click on the row of the file you want to download to expand the details.
+![Download2](https://user-images.githubusercontent.com/36463798/56482873-42717e80-647b-11e9-90ba-01b34d17b674.PNG)
+
+Now click on the red Delete button located on the right side of the expanded details section. The file will be deleted and will no longer show up on the table.
+
 # Creating Accounts 
 An account is required to use KML Guard. 
 
