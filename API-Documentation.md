@@ -1,0 +1,188 @@
+# API Documentation
+
+The API has 3 endpoints: Accounts, Uploads, and Downloads. In order to use the API, permissions for each endpoint must be given to your organization, and an API token must obtained by successfully logging into the API. This token is used to authenticate, and is passed through as an Authorization Token header in calls made to the API. The API will always respond in JSON, and arguments to the endpoints will also be in JSON.
+
+## Methods
+### Accounts
+* [Create an Account](#create-an-account)
+* [Obtain an Authorization Token](#obtain-an-authorization-token)
+* [Get all Accounts](#get-an-account)
+* [Get an Account](#get-an-account)
+* [Delete an Account](#delete-an-account)
+
+### Uploads
+* [Upload a KML File](#upload-a-kml-file)
+* [Get all Uploads](#get-all-uploads)
+* [Get an Upload](#get-an-upload)
+* [Delete an Upload](#delete-an-upload)
+
+### Downloads
+* [Download a KML File](#upload-a-kml-file)
+* [Get all Downloads](#get-all-downloads)
+* [Get all Downloads of a User](#get-all-downloads-of-a-user)
+
+
+## Accounts
+
+### Create an Account
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| POST   | Authorization Token    | /api/accounts/create | Allows for the creation of a new account based on passed parameters |
+
+A call to this API method will result in the creation of a new account according to the arguments passed in the request body.
+#### Parameters
+<table>
+<tr>
+<td><b>username</b><br><i>required</i></td>
+<td>A unique username of at least 4 characters<br><i>Example: Mark</i></td>
+</tr>
+<tr>
+<td><b>password</b><br><i>required</i></td>
+<td>A password of at least 6 characters<br><i>Example: hd82x23</i></td>
+</tr>
+<tr>
+<td><b>first_name</b><br><i>optional</i></td>
+<td>The first name of the user<br><i>Example: Mark</i></td>
+</tr>
+<tr>
+<td><b>last_name</b><br><i>optional</i></td>
+<td>The last name of the user<br><i>Example: Smith</i></td>
+</tr>
+<tr>
+<td><b>organization</b><br><i>optional</i></td>
+<td>The organization of the user<br><i>Example: Yneif</i></td>
+</tr>
+<tr>
+<td><b>delete_permission</b><br><i>optional</i></td>
+<td>Determines if account has permission to delete files (1 = Yes, 0 = No, Default = 0)<br><i>Example: 1</i></td>
+</tr>
+</table>
+
+#### Request Body Example
+```javascript
+{
+    "username": "mark",
+    "password": "hd82x23",
+    "first_name": "Mark",
+    "last_name": "Smith",
+    "organization": "Yneif",
+    "delete_permission": "1"
+}
+```
+
+### Obtain an Authorization Token
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| POST   | None    | /api/accounts/login | Generate an authorization token for a user |
+
+
+A call to this API method will generate an authorization token for a user according to the arguments passed in the request body. With the token, the user has permission to access the endpoints of the API.
+#### Parameters
+<table>
+<tr>
+<td><b>username</b><br><i>required</i></td>
+<td>A username of an existing account<br><i>Example: Mark</i></td>
+</tr>
+<tr>
+<td><b>password</b><br><i>required</i></td>
+<td>The password of that account<br><i>Example: hd82x23</i></td>
+</tr>
+</table>
+
+#### Request Body Example
+```javascript
+{
+    "username": "mark",
+    "password": "hd82x23",
+}
+```
+
+### Get all Accounts
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| POST   | Authorization Token    | /api/accounts/ | Return a list of all accounts in the database |
+
+A call to this API method will return a list of all accounts currently in the database. The response will be a json array. An empty array will be returned if there is no account in the database.
+
+### Get an Account
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| GET   | Authorization Token    | /api/accounts/username | Return the account information of the specified username |
+
+A call to this API method will return an account with the specified username. The response will be a json object. A message "account does not exist" will be return if the account is not found in the database.
+
+### Delete an Account
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| DELETE   | Authorization Token    | /api/accounts/username | Delete the account with the specified username |
+
+A call to this API method will remove the account with the specified username. The account will be permanently deleted from the database. A message "account deleted" will be return if the method is successful.
+
+## Uploads 
+
+### Upload a KML File
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| POST   | Authorization Token    | /api/uploads/ | Generate an authorization token for a user |
+
+A call to this API method will result in the creation of a new upload according to the arguments passed in the request body. The format of the arguments in the request body must be a multi-part form. 
+#### Parameters
+<table>
+<tr>
+<td><b>Subject</b><br><i>required</i></td>
+<td>A name for the upload<br><i>Example: Fire Alert</i></td>
+</tr>
+<tr>
+<td><b>Description</b><br><i>required</i></td>
+<td>A short description of the KML file<br><i>Example: There is a fire at District 1 at...</i></td>
+</tr>
+<tr>
+<td><b>File</b><br><i>required</i></td>
+<td>A KML file to be uploaded<br><i>Example: file.kml</i></td>
+</tr>
+</table>
+
+### Get all Uploads
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| GET   | Authorization Token    | /api/uploads/ | Return a list of all uploads in the database |
+
+A call to this API method will return a list of all uploads currently in the database. The response will be a json array. An empty array will be returned if there is no upload in the database.
+
+
+### Get an Upload
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| GET   | Authorization Token    | /api/uploads/:uploadID | Return an upload with the specified ID |
+
+A call to this API method will return an the upload information according to the upload ID specified in the route. The upload information include the upload_id, files_id, subject, description, upload_date, upload_by, filename, file_size, delete_date, delete_by, last_modified, and parser_errors.
+
+### Delete an Upload
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| DELETE   | Authorization Token    | /api/uploads/:uploadID | Remove the KML file with the specified ID |
+
+This method requires the account calling the method to have delete permission. A call to this API method will delete the file with the specified upload ID. The targeted KML file will be removed from the database and the fields "delete_date" and "delete_by" will be updated to the upload information.
+
+##Downloads
+
+###Download a KML File
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| POST   | Authorization Token    | /api/uploads/:uploadID | Return a download of the KML file with the specified ID |
+
+A call to this API method will return a download of the KML file with the specified upload ID. A download entry will be saved in the database with the following fields: download_id, upload_id, download_date, download_via, and download_by.
+
+### Get all Downloads
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| GET   | Authorization Token    | /api/downloads/ | Return a list of all downloads in the database |
+
+A call to this API method will return a list of all downloads currently in the database. The response will be a json array. An empty array will be returned if there is no download in the database.
+
+### Get all Downloads of a User
+| Method | Header | Route            | Description                                                      |
+|---------|--------|------------------|------------------------------------------------------------------|
+| GET   | Authorization Token    | /api/uploads/:username | Return a list of all downloads made by the specified username |
+
+A call to this API method will return a list of all downloads made by a specific account. 
