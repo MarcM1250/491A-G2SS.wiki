@@ -65,10 +65,11 @@ MEAN stack:
 To make our app better, your contributions are very welcome.
 
 1. [Fork our repository](https://help.github.com/en/articles/fork-a-repo).
-2. Make your contribution.
-3. Submit a pull request to us.
+2. Make your contributions to the forked repository.
+3. [Create a pull request](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork).
 
 # Support
+Questions, comments, and concerns can be emailed to: chelseamarfil@yahoo.com
 
 # API Documentation
 
