@@ -245,3 +245,5 @@ A call to this API method will return a list of all downloads made by a specific
     "message": "will be added later"
 }
 ```
+
+# FAQs
