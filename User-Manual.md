@@ -16,7 +16,7 @@ picture
 # Creating Accounts 
 An account is required to use KML Guard. 
 
-**G2SS account administrators** administer accounts to Mission Partners, DoD Agencies, and other G2SS personnel.
+Only **G2SS account administrators** can create and administer accounts to users such as Mission Partners, DoD Agencies, and other G2SS personnel.
 
 To create an account, an account administrator can follow these steps:
 1. Navigate to the KML Guard website where you will be greeted by the login page.
