@@ -30,6 +30,8 @@ Click on the row of the file you want to download to expand the details.
 ![Download2](https://user-images.githubusercontent.com/36463798/56482873-42717e80-647b-11e9-90ba-01b34d17b674.PNG)
 
 Now click on the red Delete button located on the right side of the expanded details section. The file will be deleted and will no longer show up on the table.
+![Delete](https://user-images.githubusercontent.com/36463798/56483037-34702d80-647c-11e9-8d1c-b0d120c60d24.PNG)
+
 
 # Creating Accounts 
 An account is required to use KML Guard. 
