@@ -9,7 +9,7 @@
   * [Downloading Files](#downloading-files)
   * [Deleting Files](#deleting-files)
   * [Uploading Files](#uploading-files)
-*[FAQs](#faqs)
+* [FAQs](#faqs)
 
 # About our System
 
