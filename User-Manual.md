@@ -26,7 +26,7 @@ Now click on the green Download button located on the right side of the expanded
 After logging in, you should be brought to the main page containing the table of uploaded files.
 ![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
 
-Click on the row of the file you want to download to expand the details.
+Click on the row of the file you want to delete to expand the details.
 ![Download2](https://user-images.githubusercontent.com/36463798/56482873-42717e80-647b-11e9-90ba-01b34d17b674.PNG)
 
 Now click on the red Delete button located on the right side of the expanded details section. 
