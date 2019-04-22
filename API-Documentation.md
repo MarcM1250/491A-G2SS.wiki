@@ -164,9 +164,9 @@ A call to this API method will return an the upload information according to the
 
 This method requires the account calling the method to have delete permission. A call to this API method will delete the file with the specified upload ID. The targeted KML file will be removed from the database and the fields "delete_date" and "delete_by" will be updated to the upload information.
 
-##Downloads
+## Downloads
 
-###Download a KML File
+### Download a KML File
 | Method | Header | Route            | Description                                                      |
 |---------|--------|------------------|------------------------------------------------------------------|
 | POST   | Authorization Token    | /api/uploads/:uploadID | Return a download of the KML file with the specified ID |
