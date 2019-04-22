@@ -63,3 +63,10 @@ Now click on the red Delete button located on the right side of the expanded det
 
 The file will be deleted and will no longer show up on the table.
 ![Delete2](https://user-images.githubusercontent.com/36463798/56483097-844ef480-647c-11e9-908f-a9baddc71d1e.PNG)
+
+## Uploading Files
+On the main page of tables, click on the Upload button found on the footer menu.
+
+Upon clicking the Upload button, a form will appear. Fill out the corresponding Filename, File Description, and choose the target file from your computer.
+
+After everything is filled out, click the green Submit button to submit the Upload Form.
