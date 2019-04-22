@@ -62,6 +62,11 @@ MEAN stack:
 [Node.js](https://nodejs.org/en/docs/): JavaScript runtime environment – lets you implement your application back-end in JavaScript.
 
 # How to Contribute
+To make our app better, your contributions are very welcome.
+
+1. [Fork our repository](https://help.github.com/en/articles/fork-a-repo).
+2. Make your contribution.
+3. Submit a pull request to us.
 
 # Support
 
