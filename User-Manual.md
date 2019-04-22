@@ -1,4 +1,20 @@
-# About Our System
+# Table of Contents  
+* [About our System](#about-our-system)
+  * [System Context](#)
+  * [System Motivation - Problem to Solve](#system-motivation---problem-to-solve)
+* [Features of our System](#features-of-our-system)
+  * [Creating Accounts](#creating-accounts)
+  * [Logging In](#logging-in)
+  * [Downloading Files](#downloading-files)
+  * [Deleting Files](#deleting-files)
+  * [Uploading Files](#uploading-files)
+
+
+
+
+
+
+# About our System
 
 ## System Context
 KML Guard is a GIS (geographic information system) file hosting service with two main interfaces that will support a cross-domain file sharing requirement. The first interface is a web interface allowing human users to manually upload individual KML files, along with basic metadata about the file being uploaded – who is uploading it and a brief description of the file. That information, along with the file itself, is accepted by the file upload GUI, and the file and its timestamped metadata is stored in the database. The server then also exposes a machine-to-machine web service API allowing other applications to query the server for information about KML files currently available, and to pull those files as a response to other API calls.
@@ -69,4 +85,3 @@ Upon clicking the Upload button, a form will appear. Fill out the corresponding 
 
 After everything is filled out, click the green Submit button to submit the Upload Form.
 ![Upload3](https://user-images.githubusercontent.com/36463798/56483523-528b5d00-647f-11e9-8c8d-7b39a52c5c2a.PNG)
-
