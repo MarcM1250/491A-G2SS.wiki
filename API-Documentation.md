@@ -1,6 +1,6 @@
 # API Documentation
 
-The API has 3 endpoints: Accounts, Uploads, and Downloads. In order to use the API, permissions for each endpoint must be given to your organization, and an API token must obtained by successfully logging into the API. This token is used to authenticate, and is passed through as an Authorization Token header in calls made to the API. The API will always respond in JSON, and arguments to the endpoints will also be in JSON.
+The API has 3 endpoints: Accounts, Uploads, and Downloads. In order to use the API, an account must be given to your organization. The account will allow user to obtain an authorization token through the API. This token is used to authenticate users and is passed as an Authorization Token header in calls made to the API. The API will always respond in JSON, and arguments to the endpoints will also be in JSON.
 
 ## Methods
 ### Accounts
@@ -29,7 +29,7 @@ The API has 3 endpoints: Accounts, Uploads, and Downloads. In order to use the A
 |---------|--------|------------------|------------------------------------------------------------------|
 | POST   | Authorization Token    | /api/accounts/create | Allows for the creation of a new account based on passed parameters |
 
-A call to this API method will result in the creation of a new account according to the arguments passed in the request body.
+This method requires the account calling the method to have delete permission. A call to this API method will result in the creation of a new account according to the arguments passed in the request body.
 #### Parameters
 <table>
 <tr>
@@ -116,7 +116,7 @@ A call to this API method will return an account with the specified username. Th
 |---------|--------|------------------|------------------------------------------------------------------|
 | DELETE   | Authorization Token    | /api/accounts/username | Delete the account with the specified username |
 
-A call to this API method will remove the account with the specified username. The account will be permanently deleted from the database. A message "account deleted" will be return if the method is successful.
+This method requires the account calling the method to have delete permission. A call to this API method will remove the account with the specified username. The account will be permanently deleted from the database. A message "account deleted" will be return if the method is successful.
 
 ## Uploads 
 
