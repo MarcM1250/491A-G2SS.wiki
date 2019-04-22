@@ -1,3 +1,27 @@
+# Table of Contents
+* [About KML Guard](#about-kml-guard)
+* [How to Install](#how-to-install)
+* [Components - Technologies Used](#components---technologies-used)
+* [How to Contribute](#how-to-contribute)
+* [Support](#support)
+* [API Documentation](#api-documentation)
+  * [Methods](#methods)
+    * [Accounts](#accounts-1)
+      * [Create an Account](#create-an-account)
+      * [Obtain an Authorization Token](#obtain-an-authorization-token)
+      * [Get all Accounts](#get-an-account)
+      * [Get an Account](#get-an-account)
+      * [Delete an Account](#delete-an-account)
+    * [Uploads](#uploads-1)
+      * [Upload a KML File](#upload-a-kml-file)
+      * [Get all Uploads](#get-all-uploads)
+      * [Get an Upload](#get-an-upload)
+      * [Delete an Upload](#delete-an-upload)
+    * [Downloads](#downloads-1)
+      * [Download a KML File](#upload-a-kml-file)
+      * [Get all Downloads](#get-all-downloads)
+      * [Get all Downloads of a User](#get-all-downloads-of-a-user)
+
 # About KML Guard
 KML Guard is a GIS (geographic information system) file hosting service with two interfaces that will support a cross-domain file sharing requirement. The first interface is a **web interface** allowing human users to manually upload individual KML files, along with basic metadata about the file being uploaded – who is uploading it and a brief description of the file. That information, along with the file itself, is accepted by the file upload GUI, and the file and its timestamped metadata is stored in the database. The server then exposes a machine-to-machine **web service API** allowing other applications to query the server for information about KML files currently available, and to pull those files as a response to other API calls.
 
