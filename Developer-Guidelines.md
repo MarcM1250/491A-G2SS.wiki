@@ -1,5 +1,5 @@
 # Table of Contents
-* [What is KML Guard](#about)  
+* [What is KML Guard?](#about)  
 * [How to Install](#install)  
 * [API Documentation](#api)
   * [Methods](#api-methods)
