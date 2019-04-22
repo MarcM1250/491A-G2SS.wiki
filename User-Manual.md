@@ -2,12 +2,14 @@
 * [About our System](#about-our-system)
   * [System Context](#system-context)
   * [System Motivation - Problem to Solve](#system-motivation---problem-to-solve)
+* [Installation Instructions](#installation-instructions)
 * [Features of our System](#features-of-our-system)
   * [Creating Accounts](#creating-accounts)
   * [Logging In](#logging-in)
   * [Downloading Files](#downloading-files)
   * [Deleting Files](#deleting-files)
   * [Uploading Files](#uploading-files)
+*[FAQs](#faqs)
 
 # About our System
 
@@ -16,6 +18,8 @@ KML Guard is a GIS (geographic information system) file hosting service with two
 
 ## System Motivation - Problem to Solve
 G2 Software Systems​ (G2SS) contracts with numerous ​DoD agencies​ including NORAD/US Northern Command. At NORAD, G2SS supports ​mission partners​ such as National Guard units, FEMA, state or local governments, etc., sharing GIS files, usually as KML, which provide amplifying information for the US DoD to provide support to those civilian authorities. In order to provide that support, the US DoD needs to engage their resources at the classified level, and so data provided by a state or county, for instance showing flood plain mapping data, needs to be transferred from an unclassified network to a classified one so that the DoD can engage some of their own mission systems to provide machinery, manpower, or other resources in support of civil authority.
+
+# Installation Instructions
 
 # Features of our System
 
@@ -104,4 +108,7 @@ Upon clicking the Upload button, a form will appear. Fill out the corresponding 
 <br/>
 
 After everything is filled out, click the green Submit button to submit the Upload Form:
+
 ![Upload3](https://user-images.githubusercontent.com/36463798/56483523-528b5d00-647f-11e9-8c8d-7b39a52c5c2a.PNG)
+
+# FAQs
