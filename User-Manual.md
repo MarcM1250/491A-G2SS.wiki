@@ -29,15 +29,13 @@ To create an account, an account administrator can follow these steps:
    5.4 **Confirm Password**: Type the password you just entered in the previous field.
 
 # Logging In
-
-## Login page
 ![login](https://user-images.githubusercontent.com/29315044/56463456-5341c780-6389-11e9-8c65-e0d2e5e23af0.png)
 
 This will be the first page you'll see when you visit our web interface. 
 
 To log into your account, simply enter your credentials into the fields provided and click the _Login_ button.
 
-## Downloading Files
+# Downloading Files
 After logging in, you should be brought to the main page containing the table of uploaded files.
 ![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
 
@@ -48,7 +46,7 @@ Click on the row of the file you want to download to expand the details.
 Now click on the green Download button located on the right side of the expanded details section. The file should now begin to download.
 ![D2](https://user-images.githubusercontent.com/36463798/56483622-f6750880-647f-11e9-8418-ddd92865af85.png)
 
-## Deleting Files
+# Deleting Files
 After logging in, you should be brought to the main page containing the table of uploaded files.
 ![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
 
@@ -62,7 +60,7 @@ Now click on the red Delete button located on the right side of the expanded det
 The file will be deleted and will no longer show up on the table.
 ![Delete2](https://user-images.githubusercontent.com/36463798/56483097-844ef480-647c-11e9-908f-a9baddc71d1e.PNG)
 
-## Uploading Files
+# Uploading Files
 On the main page of tables, click on the Upload button found on the footer menu.
 ![Upload 1](https://user-images.githubusercontent.com/36463798/56483427-cb3de980-647e-11e9-957c-de78e91640a8.PNG)
 
