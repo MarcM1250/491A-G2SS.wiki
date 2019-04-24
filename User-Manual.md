@@ -55,14 +55,18 @@ To create an account, an account administrator can follow these steps:
 3. Upon successful login, you are navigated to our main page.
 4. At the top right of the main page, there is a 'Create Account' button that is only visible to users logged in with admin credentials. Click this button.
 5. Our web form will give you four prompts which must be completed.
+  
+   5.1 **First Name**: First name of the user the account is being created for. e.g. `John`
+
+   5.2 **Last Name**: Last name of the user the account is being created for. e.g. `Doe`
+
+   5.3 **Email**: Email address of the user the account is being created for. e.g. `john.doe@hotmail.com`
    
-   5.1 **Email**: Email address of the user the account is being created for. e.g. `john.doe@hotmail.com`
+   5.4 **Username**: A username for the user that is at least 6 characters long, containing only A-Z, 0-9, and special characters !, @, #, etc. e.g. `G2SSjohn`
    
-   5.2 **Username**: A username for the user that is at least 6 characters long, containing only A-Z, 0-9, and special characters !, @, #, etc. e.g. `G2SSjohn`
+   5.5 **Password**: A password for the user that is at least 10 characters, contains at least one number character, and one special character. e.g. `!nS3cur3p455w0rd`
    
-   5.3 **Password**: A password for the user that is at least 10 characters, contains at least one number character, and one special character. e.g. `!nS3cur3p455w0rd`
-   
-   5.4 **Confirm Password**: Type the password you just entered in the previous field.
+   5.6 **Confirm Password**: Type the password you just entered in the previous field.
 
 ## Logging In
 ![login](https://user-images.githubusercontent.com/29315044/56463456-5341c780-6389-11e9-8c65-e0d2e5e23af0.png)
