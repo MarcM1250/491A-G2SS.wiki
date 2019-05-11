@@ -137,3 +137,9 @@ After everything is filled out, click the green Submit button to submit the Uplo
 ![Upload3](https://user-images.githubusercontent.com/36463798/56483523-528b5d00-647f-11e9-8c8d-7b39a52c5c2a.PNG)
 
 # FAQs
+What is a KML file?
+What is a GIS file?
+What is a classified network?
+What is an unclassified network?
+What is a "guard"?
+What is an API?
