@@ -335,7 +335,10 @@ DoD agencies operating on classified networks. These actors will use our API in 
 
 A guard is also known as a “cross domain solution” or CDS. It is a term used in the DoD world for a very special piece of hardware/software that has been authorized to “bridge” between an unclassified network and a classified one, or between two classified networks where they are rated at different levels of classification, like between a SECRET network and a TOP SECRET one. For our project, nothing will touch the guard. Hypothetically, software running on that guard box would reach out and “tickle” our web APIs to pull up an unclassified KML file. The guard would invoke our API to get the KML file and then subject it to 89 gazillion types of security scans, and then place it into a purgatory area where it can eventually be made available to computers running on the SECRET network. 
 
+(Source: our industry stakeholder)
+
 **6. What is KML?**
+
 "Keyhole Markup Language (KML) is an XML-based format for storing geographic data and associated content and is an official Open Geospatial Consortium (OGC) standard. KML is a common format for sharing geographic data with non-GIS users as it can be easily delivered on the Internet and viewed in a number of free applications, including Google Earth and ArcGIS Explorer. KML files have either a .kml or .kmz (for compressed or zipped KML files) file extension." 
 
 (Source and for further information: http://desktop.arcgis.com/en/arcmap/10.3/manage-data/kml/what-is-kml-.htm)
