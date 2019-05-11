@@ -64,15 +64,15 @@ MEAN stack:
 # How to Contribute
 To make our app better, your contributions are very welcome.
 
-To contribute:
+**To contribute:**
 1. [Fork our repository](https://help.github.com/en/articles/fork-a-repo).
 2. Make your contributions to the forked repository.
 3. [Create a pull request](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork).
 
-Our future work/things to contribute:
+**Our future work/things to contribute:**
 1. KML parser for file upload.
 
-How our files are organized:
+**How our files are organized:**
 
 To get to the login UI files:
 
