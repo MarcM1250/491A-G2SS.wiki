@@ -137,9 +137,43 @@ After everything is filled out, click the green Submit button to submit the Uplo
 ![Upload3](https://user-images.githubusercontent.com/36463798/56483523-528b5d00-647f-11e9-8c8d-7b39a52c5c2a.PNG)
 
 # FAQs
-What is a KML file?
-What is a GIS file?
-What is a classified network?
-What is an unclassified network?
-What is a "guard"?
-What is an API?
+# FAQs
+**1. What is an API?**
+
+An API is a set of functions allowing the creation of applications that access the features or data of an operating system, application, or other service.
+
+In the case of our project, we are developing an API for developers to use to access the files in our system.
+
+**2. What can I contribute to this project?**
+
+We currently need to implement a KML parser for file uploads.
+
+**3. Who are the primary actors of the Web UI?**
+
+Mission partners operating on unclassified networks. Mission partners primarily upload KML files. 
+
+**4. Who are the primary actors of the API?**
+
+DoD agencies operating on classified networks. These actors will use our API in their applications to retrieve the files in our system. These files provide amplifying information, especially during an emergency or crisis. Our API will allow them to see these files and, in turn, engage support and mission systems at the classified level.
+
+**5. What is a "guard"?**
+
+A guard is also known as a “cross domain solution” or CDS. It is a term used in the DoD world for a very special piece of hardware/software that has been authorized to “bridge” between an unclassified network and a classified one, or between two classified networks where they are rated at different levels of classification, like between a SECRET network and a TOP SECRET one. For our project, nothing will touch the guard. Hypothetically, software running on that guard box would reach out and “tickle” our web APIs to pull up an unclassified KML file. The guard would invoke our API to get the KML file and then subject it to 89 gazillion types of security scans, and then place it into a purgatory area where it can eventually be made available to computers running on the SECRET network. 
+
+(Source: our industry stakeholder)
+
+**6. What is KML?**
+
+"Keyhole Markup Language (KML) is an XML-based format for storing geographic data and associated content and is an official Open Geospatial Consortium (OGC) standard. KML is a common format for sharing geographic data with non-GIS users as it can be easily delivered on the Internet and viewed in a number of free applications, including Google Earth and ArcGIS Explorer. KML files have either a .kml or .kmz (for compressed or zipped KML files) file extension." 
+
+(Source and for further information: http://desktop.arcgis.com/en/arcmap/10.3/manage-data/kml/what-is-kml-.htm)
+
+**7. What is GIS?**
+
+"A geographic information system (GIS) is a framework for gathering, managing, and analyzing data. Rooted in the science of geography, GIS integrates many types of data. It analyzes spatial location and organizes layers of information into visualizations using maps and 3D scenes. ​With this unique capability, GIS reveals deeper insights into data, such as patterns, relationships, and situations—helping users make smarter decisions."
+
+(Source and for further information: https://www.esri.com/en-us/what-is-gis/overview) 
+
+**8. Will this system actually be used in the real-world?**
+
+Not right away. Our team is working on an “early prototype.” If government customers wanted to move forward after this phase, then our software would be put through some rigorous testing and code quality evaluations before being staged for further testing on some closed, protected networks.  And then, if all hurdles are cleared, the software might be deployed to some cloud servers and used by actual mission partners to exchange GIS data. 
