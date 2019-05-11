@@ -72,6 +72,24 @@ To contribute:
 Our future work/things to contribute:
 1. KML parser for file upload.
 
+How our files are organized:
+
+To get to the login UI files:
+
+     view -> src -> components -> login
+
+To get to the main page UI files:
+
+     view -> src -> components -> main
+
+To get to our database model files:
+
+     view -> src -> models
+
+To get to our api files:
+
+     server -> api
+
 # Support
 Questions, comments, and concerns can be emailed to: chelseamarfil@yahoo.com
 
