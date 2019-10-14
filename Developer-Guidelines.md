@@ -240,7 +240,7 @@ A call to this API method will result in the creation of a new upload according 
 #### Parameters
 <table>
 <tr>
-<td><b>Subject</b><br><i>required</i></td>
+<td><b>title</b><br><i>required</i></td>
 <td>A name for the upload<br><i>Example: Fire Alert</i></td>
 </tr>
 <tr>
