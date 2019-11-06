@@ -138,11 +138,11 @@ This method requires the account calling the method to have delete permission. A
 <td>A password of at least 6 characters<br><i>Example: hd82x23</i></td>
 </tr>
 <tr>
-<td><b>first_name</b><br><i>optional</i></td>
+<td><b>first_name</b><br><i>required</i></td>
 <td>The first name of the user<br><i>Example: Mark</i></td>
 </tr>
 <tr>
-<td><b>last_name</b><br><i>optional</i></td>
+<td><b>last_name</b><br><i>required</i></td>
 <td>The last name of the user<br><i>Example: Smith</i></td>
 </tr>
 <tr>
@@ -150,7 +150,7 @@ This method requires the account calling the method to have delete permission. A
 <td>The organization of the user<br><i>Example: Yneif</i></td>
 </tr>
 <tr>
-<td><b>delete_permission</b><br><i>optional</i></td>
+<td><b>delete_permission</b><br><i>required</i></td>
 <td>Determines if account has permission to delete files (1 = Yes, 0 = No, Default = 0)<br><i>Example: 1</i></td>
 </tr>
 </table>
@@ -158,12 +158,12 @@ This method requires the account calling the method to have delete permission. A
 #### Request Body Example
 ```javascript
 {
-    "username": "mark",
-    "password": "hd82x23",
-    "first_name": "Mark",
-    "last_name": "Smith",
-    "organization": "Yneif",
-    "delete_permission": "1"
+    "username": "user",
+    "password": "pass",
+    "first_name": "fname",
+    "last_name": "lname",
+    "organization": "organization",
+    "delete_permission": false
 }
 ```
 
@@ -192,6 +192,21 @@ A call to this API method will generate an authorization token for a user accord
     "username": "mark",
     "password": "hd82x23",
 }
+
+#### Response Example
+```javascript
+{
+    "message": "Account created",
+    "account": {
+        "_id": "5dc322330f54fb02fcb03227",
+        "username": "user",
+        "password": "$2b$10$AtlzA1F6EEo3KmaM9YypeuFwUQgmZzGlWbeQRfJoo2LgnFhwD8NE6",
+        "first_name": "user",
+        "last_name": "user",
+        "delete_permission": false,
+        "__v": 0
+    }
+}
 ```
 
 ### Get all Accounts
@@ -204,7 +219,23 @@ A call to this API method will return a list of all accounts currently in the da
 #### Response Example
 ```javascript
 {
-    "message": "will be added later"
+   [
+    {
+        "username": "admin",
+        "password": "$2b$10$cL66f3pU.joce66bz8wsZO012QF6gzCS.nspxz2y1DRvtio5KF7dG",
+        "organization": "admin",
+        "first_name": "admin",
+        "last_name": "admin",
+        "delete_permission": true
+    },
+    {
+        "username": "user",
+        "password": "$2b$10$huKqVqq1g3.VDObEUxNw2Ox55QXTLT.Y2043VWRAmlkCtCzuhniJO",
+        "first_name": "user",
+        "last_name": "user",
+        "delete_permission": false
+    }
+]
 }
 ```
 
