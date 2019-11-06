@@ -165,6 +165,21 @@ This method requires the account calling the method to have delete permission. A
     "organization": "organization",
     "delete_permission": false
 }
+
+#### Response Example
+```javascript
+{
+    "message": "Account created",
+    "account": {
+        "_id": "5dc322330f54fb02fcb03227",
+        "username": "user",
+        "password": "$2b$10$AtlzA1F6EEo3KmaM9YypeuFwUQgmZzGlWbeQRfJoo2LgnFhwD8NE6",
+        "first_name": "user",
+        "last_name": "user",
+        "delete_permission": false,
+        "__v": 0
+    }
+}
 ```
 
 ### Obtain an Authorization Token
