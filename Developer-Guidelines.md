@@ -165,6 +165,7 @@ This method requires the account calling the method to have delete permission. A
     "organization": "organization",
     "delete_permission": false
 }
+```
 
 #### Response Example
 ```javascript
