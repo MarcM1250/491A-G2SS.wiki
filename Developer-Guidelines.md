@@ -205,23 +205,16 @@ A call to this API method will generate an authorization token for a user accord
 #### Request Body Example
 ```javascript
 {
-    "username": "mark",
-    "password": "hd82x23",
+    "username": "user",
+    "password": "pass",
 }
 
 #### Response Example
 ```javascript
 {
-    "message": "Account created",
-    "account": {
-        "_id": "5dc322330f54fb02fcb03227",
-        "username": "user",
-        "password": "$2b$10$AtlzA1F6EEo3KmaM9YypeuFwUQgmZzGlWbeQRfJoo2LgnFhwD8NE6",
-        "first_name": "user",
-        "last_name": "user",
-        "delete_permission": false,
-        "__v": 0
-    }
+    "message": "Authentication successful",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InVzZXIiLCJ1c2VySWQiOiI1ZGMzMjI5MmMwMzY4MTE1MjRmNTM3NDYiLCJkZWxldGVfcGVybWlzc2lvbiI6ZmFsc2UsImlhdCI6MTU3MzA2OTY4NywiZXhwIjoxNTczMDk4NDg3fQ.__8gvyXDZAZthmEVEkB5zcM8yxoSKR5JlNndUrylL9I",
+    "delete_permission": false
 }
 ```
 
@@ -265,7 +258,12 @@ A call to this API method will return an account with the specified username. Th
 #### Response Example
 ```javascript
 {
-    "message": "will be added later"
+    "_id": "5dc32292c036811524f53746",
+    "username": "user",
+    "password": "$2b$10$huKqVqq1g3.VDObEUxNw2Ox55QXTLT.Y2043VWRAmlkCtCzuhniJO",
+    "first_name": "user",
+    "last_name": "user",
+    "delete_permission": false
 }
 ```
 
@@ -275,6 +273,13 @@ A call to this API method will return an account with the specified username. Th
 | DELETE   | Authorization Token    | /api/accounts/username | Delete the account with the specified username |
 
 This method requires the account calling the method to have delete permission. A call to this API method will remove the account with the specified username. The account will be permanently deleted from the database. A message "account deleted" will be return if the method is successful.
+
+#### Response Example
+```javascript
+{
+    "message": "Account deleted"
+}
+```
 
 ## Uploads 
 
@@ -303,7 +308,17 @@ A call to this API method will result in the creation of a new upload according 
 #### Response Example
 ```javascript
 {
-    "message": "will be added later"
+    "message": "Upload created successfully",
+    "createdUpload": {
+        "_id": "5dc32405c036811524f53747",
+        "title": "test_title",
+        "description": "test_description",
+        "upload_date": "2019-11-06T19:50:29.741Z",
+        "upload_by": "admin",
+        "last_modified": "2019-11-06T19:50:29.741Z",
+        "filename": "4mb.kml",
+        "file_size": 4695702
+    }
 }
 ```
 
@@ -316,9 +331,43 @@ A call to this API method will return a list of all uploads currently in the dat
 
 #### Response Example
 ```javascript
-{
-    "message": "will be added later"
-}
+[
+    {
+        "_id": "5dc32467c036811524f5376d",
+        "title": "test_title",
+        "description": "test_description",
+        "upload_date": "2019-11-06T19:52:07.070Z",
+        "last_modified": "2019-11-06T19:52:07.070Z",
+        "upload_by": "admin",
+        "filename": "MA_cities.kml",
+        "file_size": 7890,
+        "parser_status": {
+            "valid": true,
+            "result": "OK",
+            "messages": []
+        },
+        "checksum": "804d86b45d5183145f676af66b8310e5"
+    },
+    {
+        "_id": "5dc32457c036811524f5375a",
+        "title": "test_title",
+        "description": "test_description",
+        "upload_date": "2019-11-06T19:51:51.538Z",
+        "last_modified": "2019-11-06T19:51:51.538Z",
+        "upload_by": "admin",
+        "filename": "4mb.kml",
+        "file_size": 4695702,
+        "parser_status": {
+            "valid": false,
+            "result": "FATAL_ERROR",
+            "messages": [
+                "[fatal] Content is not allowed in prolog. (1:1)",
+                "[fatal] Content is not allowed in prolog."
+            ]
+        },
+        "checksum": "7ec107546880d01073e3c79fc0a14986"
+    }
+]
 ```
 
 ### Get an Upload
@@ -331,7 +380,22 @@ A call to this API method will return an the upload information according to the
 #### Response Example
 ```javascript
 {
-    "message": "will be added later"
+    "upload": {
+        "_id": "5dc32467c036811524f5376d",
+        "title": "test_title",
+        "description": "test_description",
+        "upload_date": "2019-11-06T19:52:07.070Z",
+        "last_modified": "2019-11-06T19:52:07.070Z",
+        "upload_by": "admin",
+        "filename": "MA_cities.kml",
+        "file_size": 7890,
+        "parser_status": {
+            "valid": true,
+            "result": "OK",
+            "messages": []
+        },
+        "checksum": "804d86b45d5183145f676af66b8310e5"
+    }
 }
 ```
 
@@ -341,6 +405,13 @@ A call to this API method will return an the upload information according to the
 | DELETE   | Authorization Token    | /api/uploads/:uploadID | Remove the KML file with the specified ID |
 
 This method requires the account calling the method to have delete permission. A call to this API method will delete the file with the specified upload ID. The targeted KML file will be removed from the database and the fields "delete_date" and "delete_by" will be updated to the upload information.
+
+#### Response Example
+```javascript
+{
+    "message": "File deleted"
+}
+```
 
 ## Downloads
 
@@ -361,8 +432,26 @@ A call to this API method will return a list of all downloads currently in the d
 #### Response Example
 ```javascript
 {
-    "message": "will be added later"
-}
+    "downloads": [
+        {
+            "_id": "5da783d029f7d603b09ee940",
+            "upload_id": "5da783d029f7d603b09ee93e",
+            "download_by": "user",
+            "download_via": "API"
+        },
+        {
+            "_id": "5da783d229f7d603b09ee943",
+            "upload_id": "5da783d229f7d603b09ee941",
+            "download_by": "user",
+            "download_via": "API"
+        },
+        {
+            "_id": "5da783d429f7d603b09ee946",
+            "upload_id": "5da783d429f7d603b09ee944",
+            "download_by": "user",
+            "download_via": "API"
+        }
+]
 ```
 
 ### Get all Downloads of a User
@@ -375,8 +464,26 @@ A call to this API method will return a list of all downloads made by a specific
 #### Response Example
 ```javascript
 {
-    "message": "will be added later"
-}
+    "downloads": [
+        {
+            "_id": "5da783d029f7d603b09ee940",
+            "upload_id": "5da783d029f7d603b09ee93e",
+            "download_by": "user",
+            "download_via": "API"
+        },
+        {
+            "_id": "5da783d229f7d603b09ee943",
+            "upload_id": "5da783d229f7d603b09ee941",
+            "download_by": "user",
+            "download_via": "API"
+        },
+        {
+            "_id": "5da783d429f7d603b09ee946",
+            "upload_id": "5da783d429f7d603b09ee944",
+            "download_by": "user",
+            "download_via": "API"
+        }
+]
 ```
 
 # FAQs
