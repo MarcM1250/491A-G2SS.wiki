@@ -227,8 +227,7 @@ A call to this API method will return a list of all accounts currently in the da
 
 #### Response Example
 ```javascript
-{
-   [
+[
     {
         "username": "admin",
         "password": "$2b$10$cL66f3pU.joce66bz8wsZO012QF6gzCS.nspxz2y1DRvtio5KF7dG",
@@ -239,13 +238,12 @@ A call to this API method will return a list of all accounts currently in the da
     },
     {
         "username": "user",
-        "password": "$2b$10$huKqVqq1g3.VDObEUxNw2Ox55QXTLT.Y2043VWRAmlkCtCzuhniJO",
+        "password": "$2b$10$gxehB9DpY060850ETaxiq.cwlpMViFhyVs7XjUgCZqVwRz/eLA/Qa",
         "first_name": "user",
         "last_name": "user",
         "delete_permission": false
     }
 ]
-}
 ```
 
 ### Get an Account
@@ -333,11 +331,11 @@ A call to this API method will return a list of all uploads currently in the dat
 ```javascript
 [
     {
-        "_id": "5dc32467c036811524f5376d",
+        "_id": "5dc326fca91a3d1f540ef1c5",
         "title": "test_title",
         "description": "test_description",
-        "upload_date": "2019-11-06T19:52:07.070Z",
-        "last_modified": "2019-11-06T19:52:07.070Z",
+        "upload_date": "2019-11-06T20:03:08.927Z",
+        "last_modified": "2019-11-06T20:03:08.927Z",
         "upload_by": "admin",
         "filename": "MA_cities.kml",
         "file_size": 7890,
@@ -349,14 +347,14 @@ A call to this API method will return a list of all uploads currently in the dat
         "checksum": "804d86b45d5183145f676af66b8310e5"
     },
     {
-        "_id": "5dc32457c036811524f5375a",
+        "_id": "5dc326f0a91a3d1f540ef1bd",
         "title": "test_title",
         "description": "test_description",
-        "upload_date": "2019-11-06T19:51:51.538Z",
-        "last_modified": "2019-11-06T19:51:51.538Z",
+        "upload_date": "2019-11-06T20:02:56.299Z",
+        "last_modified": "2019-11-06T20:02:56.299Z",
         "upload_by": "admin",
-        "filename": "4mb.kml",
-        "file_size": 4695702,
+        "filename": "1mb.kml",
+        "file_size": 1720738,
         "parser_status": {
             "valid": false,
             "result": "FATAL_ERROR",
@@ -365,7 +363,7 @@ A call to this API method will return a list of all uploads currently in the dat
                 "[fatal] Content is not allowed in prolog."
             ]
         },
-        "checksum": "7ec107546880d01073e3c79fc0a14986"
+        "checksum": "a6494128e9513b97d220f4b2b5f9481e"
     }
 ]
 ```
