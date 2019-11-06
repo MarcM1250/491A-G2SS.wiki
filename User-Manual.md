@@ -10,6 +10,7 @@
   * [Downloading Files](#downloading-files)
   * [Deleting Files](#deleting-files)
   * [Uploading Files](#uploading-files)
+* [Table Usability] (#table-usability)
 * [FAQs](#faqs)
 
 # About our System
@@ -137,6 +138,10 @@ Upon clicking the Upload button, a form will appear. Fill out the corresponding 
 After everything is filled out, click the green Submit button to submit the Upload Form:
 
 ![Upload3](https://user-images.githubusercontent.com/36463798/56483523-528b5d00-647f-11e9-8c8d-7b39a52c5c2a.PNG)
+
+# Table Usability
+
+
 
 # FAQs
 **What is an API?**
