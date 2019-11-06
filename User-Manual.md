@@ -143,12 +143,34 @@ After everything is filled out, click the green Submit button to submit the Uplo
 
 # Table Usability
 ## Filter Bar
+To more easily find the KML files you are looking for, you can use the filter bar found above the file table.
+![image](https://user-images.githubusercontent.com/36463798/68334958-694a7780-0090-11ea-9fa3-8ea5a5d6b10b.png)
+
+By default, it will filter by the Title of the file. To change what aspect of the file is being filter, click on the dropdown box to the left of the filter bar.
+[image here pointing at dropdown box]
+
+From the dropdown box, click either Title, Filename, Uploader, or Upload Date to set the filter to that.
+
+After you are satisfied with the selected filter, type in the filter bar to the right of the dropdown box to start filtering.
+[image of filter working on file table]
+
+However, if you selected Upload Date from the dropdown box you may notice the filter bar has now changed to a three section filter bar.
+[image of Upload Date filter bar]
+
+Here, you will need to enter your preferred Upload Date in the form of MM/DD/YYYY.
+The corresponding boxes follow this format with the first box taking 2 digits for the Month, the second box taking 2 digits for the Day, and the last box taking 4 digits for the Year.
+[image of Upload Date filter working on file table]
 
 ## Sorting
+If you need a more basic way of moving files around, you can simply sort files in increasing or decreasing order by Title, Upload Date, or the Uploader.
 
+To do so, you just need to click on either the Title, Upload Date, or Uploaded By header on the file table.
+[image here]
 
+Clicking on a header will display an arrow indicating it is sorting that header either in increasing (Up) or decreasing (Down) order.
+[image here]
 
-
+Both Title and Uploader sorting will sort alphabetically while the Upload Date sorting will sort by most recent or least recent.
 
 
 # FAQs
