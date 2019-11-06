@@ -11,6 +11,8 @@
   * [Deleting Files](#deleting-files)
   * [Uploading Files](#uploading-files)
 * [Table Usability](#table-usability)
+  * [Filter Bar](#filter-bar)
+  * [Sorting](#sorting)
 * [FAQs](#faqs)
 
 # About our System
@@ -140,6 +142,12 @@ After everything is filled out, click the green Submit button to submit the Uplo
 ![Upload3](https://user-images.githubusercontent.com/36463798/56483523-528b5d00-647f-11e9-8c8d-7b39a52c5c2a.PNG)
 
 # Table Usability
+## Filter Bar
+
+## Sorting
+
+
+
 
 
 
