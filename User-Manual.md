@@ -10,7 +10,7 @@
   * [Downloading Files](#downloading-files)
   * [Deleting Files](#deleting-files)
   * [Uploading Files](#uploading-files)
-* [Table Usability] (#table-usability)
+* [Table Usability](#table-usability)
 * [FAQs](#faqs)
 
 # About our System
