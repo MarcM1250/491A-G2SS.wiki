@@ -34,10 +34,10 @@ G2 Software Systems​ (G2SS) contracts with numerous ​DoD agencies​ includi
 `cd view`
 3. Open a new, separate terminal window and go into the 'server' directory by entering into the new terminal window:
 `cd 491A-G2SS/server`
-4. In the 'view' directory terminal, enter `ng serve`.
-5. In the 'server' directory terminal, enter `npm start`. `npm i` may need to be entered before 'npm start' to install needed packages.
+4. In the 'view' directory terminal, enter `npm start`.
+5. In the 'server' directory terminal, enter `npm start`. (**NOTE:** `npm i` may need to be entered before 'npm start' to install needed packages.)
 
-Once view is fully compiled and server is running, navigate to localhost:4200 from your browser.
+Once view is finished compiling and the server is running, navigate to localhost:8080 from your browser.
 
 Login page test account credentials from database:
 
