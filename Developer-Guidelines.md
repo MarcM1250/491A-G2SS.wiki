@@ -295,11 +295,11 @@ A call to this API method will result in the creation of a new upload according 
 <td>A name for the upload<br><i>Example: Fire Alert</i></td>
 </tr>
 <tr>
-<td><b>Description</b><br><i>required</i></td>
+<td><b>description</b><br><i>required</i></td>
 <td>A short description of the KML file<br><i>Example: There is a fire at District 1 at...</i></td>
 </tr>
 <tr>
-<td><b>File</b><br><i>required</i></td>
+<td><b>file</b><br><i>required</i></td>
 <td>A KML file to be uploaded<br><i>Example: file.kml</i></td>
 </tr>
 </table>
