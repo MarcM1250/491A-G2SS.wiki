@@ -208,6 +208,7 @@ A call to this API method will generate an authorization token for a user accord
     "username": "user",
     "password": "pass",
 }
+```
 
 #### Response Example
 ```javascript
