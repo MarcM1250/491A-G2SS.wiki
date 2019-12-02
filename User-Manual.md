@@ -171,11 +171,11 @@ If you need a more basic way of moving files around, you can simply sort files i
 
 To do so, you just need to click on either the Title, Upload Date, or Uploaded By header on the file table.
 
-[image here]
+![image](https://user-images.githubusercontent.com/36463798/69989637-dd920280-14f8-11ea-8b31-5dc7fe5ee44f.png)
 
 Clicking on a header will display an arrow indicating it is sorting that header either in increasing (Up) or decreasing (Down) order.
 
-[image here]
+![image](https://user-images.githubusercontent.com/36463798/69989672-f8fd0d80-14f8-11ea-9083-6589854b7cf9.png)
 
 Both Title and Uploader sorting will sort alphabetically while the Upload Date sorting will sort by most recent or least recent.
 
