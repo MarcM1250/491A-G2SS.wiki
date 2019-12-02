@@ -103,7 +103,7 @@ Now click on the blue Download button located on the bottom of the expanded deta
 ## Deleting Files
 After logging in, you should be brought to the main page containing the table of uploaded files:
 
-![image](https://user-images.githubusercontent.com/36463798/69995517-10da8e80-1505-11ea-84dc-48f8e3346983.png)
+![image](https://user-images.githubusercontent.com/36463798/69995803-9f4f1000-1505-11ea-9b0b-06b36769a1c8.png)
 
 <br/>
 <br/>
