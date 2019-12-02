@@ -124,21 +124,21 @@ The file will be deleted and will no longer show up on the table.
 ## Uploading Files
 On the main page of tables, click on the Upload button found on the footer menu:
 
-![Upload 1](https://user-images.githubusercontent.com/36463798/56483427-cb3de980-647e-11e9-957c-de78e91640a8.PNG)
+![image](https://user-images.githubusercontent.com/36463798/69997824-d4f5f800-1509-11ea-812d-50e690eb846e.png)
 
 <br/>
 <br/>
 
 Upon clicking the Upload button, a form will appear. Fill out the corresponding Filename, File Description, and choose the target file from your computer:
 
-![image](https://user-images.githubusercontent.com/36463798/56483449-ead51200-647e-11e9-976a-8898ce42e378.png)
+![image](https://user-images.githubusercontent.com/36463798/69997962-2b633680-150a-11ea-9871-246d220100f0.png)
 
 <br/>
 <br/>
 
-After everything is filled out, click the green Submit button to submit the Upload Form:
+After everything is filled out, click the Submit button to submit the Upload Form:
 
-![Upload3](https://user-images.githubusercontent.com/36463798/56483523-528b5d00-647f-11e9-8c8d-7b39a52c5c2a.PNG)
+![image](https://user-images.githubusercontent.com/36463798/69998047-577eb780-150a-11ea-8808-41e7eacdfb0c.png)
 
 # Table Usability
 ## Filter Bar
