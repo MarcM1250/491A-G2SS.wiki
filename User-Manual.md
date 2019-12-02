@@ -148,22 +148,23 @@ To more easily find the KML files you are looking for, you can use the filter ba
 
 By default, it will filter by the Title of the file. To change what aspect of the file is being filter, click on the dropdown box to the left of the filter bar.
 
-[image here pointing at dropdown box]
+![image](https://user-images.githubusercontent.com/36463798/69989208-fbab3300-14f7-11ea-9125-48c131ba56bc.png)
 
 From the dropdown box, click either Title, Filename, Uploader, or Upload Date to set the filter to that.
 
 After you are satisfied with the selected filter, type in the filter bar to the right of the dropdown box to start filtering.
 
-[image of filter working on file table]
+![image](https://user-images.githubusercontent.com/36463798/69989292-2a290e00-14f8-11ea-87e4-347f202cec7d.png)
+
 
 However, if you selected Upload Date from the dropdown box you may notice the filter bar has now changed to a three section filter bar.
 
-[image of Upload Date filter bar]
+![image](https://user-images.githubusercontent.com/36463798/69989322-40cf6500-14f8-11ea-96fe-3d4895613cb8.png)
 
 Here, you will need to enter your preferred Upload Date in the form of MM/DD/YYYY.
 The corresponding boxes follow this format with the first box taking 2 digits for the Month, the second box taking 2 digits for the Day, and the last box taking 4 digits for the Year.
 
-[image of Upload Date filter working on file table]
+![image](https://user-images.githubusercontent.com/36463798/69989497-91df5900-14f8-11ea-8f7b-739f3ade24d3.png)
 
 ## Sorting
 If you need a more basic way of moving files around, you can simply sort files in increasing or decreasing order by Title, Upload Date, or the Uploader.
