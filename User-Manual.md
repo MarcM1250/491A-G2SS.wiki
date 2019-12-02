@@ -129,7 +129,7 @@ On the main page of tables, click on the Upload button found on the footer menu:
 <br/>
 <br/>
 
-Upon clicking the Upload button, a form will appear. Fill out the corresponding Filename, File Description, and choose the target file from your computer:
+Upon clicking the Upload button, a form will appear. Fill out the corresponding Title, File Description, and choose the target file from your computer:
 
 ![image](https://user-images.githubusercontent.com/36463798/69997962-2b633680-150a-11ea-9871-246d220100f0.png)
 
