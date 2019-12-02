@@ -74,7 +74,8 @@ To create an account, an account administrator can follow these steps:
    5.6 **Confirm Password**: Type the password you just entered in the previous field.
 
 ## Logging In
-![login](https://user-images.githubusercontent.com/29315044/56463456-5341c780-6389-11e9-8c65-e0d2e5e23af0.png)
+![image](https://user-images.githubusercontent.com/36463798/69995517-10da8e80-1505-11ea-84dc-48f8e3346983.png)
+
 
 This will be the first page you'll see when you visit our web interface. 
 
@@ -83,44 +84,42 @@ To log into your account, simply enter your credentials into the fields provided
 ## Downloading Files
 After logging in, you should be brought to the main page containing the table of uploaded files:
 
-![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
+![image](https://user-images.githubusercontent.com/36463798/69995803-9f4f1000-1505-11ea-9b0b-06b36769a1c8.png)
 
 <br/>
 <br/>
 
 Click on the row of the file you want to download to expand the details:
 
-![D1](https://user-images.githubusercontent.com/36463798/56483617-eb21dd00-647f-11e9-8d67-0b6b5fd3c2e7.png)
+![image](https://user-images.githubusercontent.com/36463798/69995954-e76e3280-1505-11ea-8923-dc73f79640a1.png)
 
 <br/>
 <br/>
 
-Now click on the green Download button located on the right side of the expanded details section. The file should now begin to download:
+Now click on the blue Download button located on the bottom of the expanded details section. The file should now begin to download:
 
-![D2](https://user-images.githubusercontent.com/36463798/56483622-f6750880-647f-11e9-8418-ddd92865af85.png)
+![image](https://user-images.githubusercontent.com/36463798/69997379-e68ad000-1508-11ea-97a0-201251df5f20.png)
 
 ## Deleting Files
 After logging in, you should be brought to the main page containing the table of uploaded files:
 
-![image](https://user-images.githubusercontent.com/36463798/56482812-e870b900-647a-11e9-8829-b7df509b39bc.png)
+![image](https://user-images.githubusercontent.com/36463798/69995517-10da8e80-1505-11ea-84dc-48f8e3346983.png)
 
 <br/>
 <br/>
 
 Click on the row of the file you want to delete to expand the details:
 
-![D1](https://user-images.githubusercontent.com/36463798/56483617-eb21dd00-647f-11e9-8d67-0b6b5fd3c2e7.png)
+![image](https://user-images.githubusercontent.com/36463798/69995954-e76e3280-1505-11ea-8923-dc73f79640a1.png)
 
 <br/>
 <br/>
 
 Now click on the red Delete button located on the right side of the expanded details section:
 
-![D3](https://user-images.githubusercontent.com/36463798/56483627-00970700-6480-11e9-85e9-24b27f470101.png)
+![image](https://user-images.githubusercontent.com/36463798/69997505-2782e480-1509-11ea-802e-03776310a08d.png)
 
-The file will be deleted and will no longer show up on the table:
-
-![Delete2](https://user-images.githubusercontent.com/36463798/56483097-844ef480-647c-11e9-908f-a9baddc71d1e.PNG)
+The file will be deleted and will no longer show up on the table.
 
 ## Uploading Files
 On the main page of tables, click on the Upload button found on the footer menu:
